@@ -1,94 +1,53 @@
 <div align="center">
 
-# Hi 👋, I'm Niño Redoble
+<a href="https://ninoredoble.is-a.dev/">
+  <img src="https://ninoredoble.is-a.dev/og.jpg" alt="Niño Redoble, designer and developer, over a paper-cut landscape of a river valley with mountains and a vinta." width="100%">
+</a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=20&duration=3000&pause=1000&color=E24E1B&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%26+Systems+Architect;Architecting+Resilient+Web+%26+Distributed+Deployments;High-Performance+Backends+%26+Interactive+Experiences;Systems-First+Engineering" alt="Typing SVG" />
-</p>
+# Hi, I'm Niño
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/g-redoble)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:redoble.gninoemmanuel@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Website-E24E1B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ninoredoble.is-a.dev/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ninoredoble)
+<img src="https://readme-typing-svg.demolab.com?font=Familjen+Grotesk&weight=700&size=22&duration=3200&pause=1100&color=7B3E3B&center=true&vCenter=true&width=650&lines=Designer+%26+developer+%C2%B7+Cagayan+de+Oro;I+design+and+build+web+and+mobile+apps;Co-founder+of+MixCortex+%C2%B7+Kivora+is+on+the+App+Store" alt="Designer and developer in Cagayan de Oro. I design and build web and mobile apps. Co-founder of MixCortex; Kivora is on the App Store." />
 
-<br/><br/>
-
-<table>
-  <tr>
-    <td valign="top"><img src="./nino-ascii.svg" width="370" alt="Niño Redoble — ASCII Portrait" /></td>
-    <td valign="top"><img src="./wordmark.svg" width="490" alt="GNEGR — 3D ASCII Wordmark" /></td>
-  </tr>
-</table>
+<p align="center"><a href="https://ninoredoble.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-7B3E3B?style=for-the-badge&logo=googlechrome&logoColor=FDF6EB" alt="Portfolio" /></a> <a href="https://ninoredoble.is-a.dev/resume/"><img src="https://img.shields.io/badge/Resume-C46864?style=for-the-badge&logo=readdotcv&logoColor=FDF6EB" alt="Resume" /></a> <a href="https://linkedin.com/in/g-redoble"><img src="https://img.shields.io/badge/LinkedIn-7B3E3B?style=for-the-badge&logoColor=FDF6EB" alt="LinkedIn" /></a> <a href="mailto:redoble.gninoemmanuel@gmail.com"><img src="https://img.shields.io/badge/Email-7B3E3B?style=for-the-badge&logo=gmail&logoColor=FDF6EB" alt="Email" /></a></p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About me
 
 <table>
   <tr>
-    <td width="70%">
-      <p>I'm <b>Ni&ntilde;o Redoble (GNEGR)</b> &mdash; a Systems Developer and Full-Stack Software Engineer who crafts resilient distributed applications, high-concurrency backends, and sleek digital experiences.</p>
-      <ul>
-        <li>&#128188; <b>System Development &amp; UI/UX Engineering</b> @ CEPALCO (React, FastAPI, Docker, Nginx)</li>
-        <li>&#9889; <b>Distributed Systems Architecture</b> &mdash; Event telemetry, real-time SCADA boards, API mesh platforms</li>
-        <li>&#128101; <b>Project Lead &amp; Architect</b> @ BuyNaBay (Campus Marketplace, React Native, Mobile Ecosystem)</li>
-        <li>&#128640; <b>Shipped 7+ Production Systems</b> across enterprise logistics, telemetry, and modern web platforms</li>
-      </ul>
+    <td width="62%" valign="top">
+      <p>I design and build web and mobile apps for businesses, from the first sketch to the version your customers use.</p>
+      <p>I'm a co-founder of MixCortex, where I built <a href="https://ninoredoble.is-a.dev/work/kivora/">Kivora</a>, a menu app for restaurants that's now live on the <a href="https://apps.apple.com/ph/app/kivora-digital-touchpoint/id6831002615">App Store</a>. Before that I built a ticketing system for <a href="https://ninoredoble.is-a.dev/work/cepalco/">CEPALCO</a> and led the team behind <a href="https://ninoredoble.is-a.dev/work/buynabay/">BuyNaBay</a>.</p>
+      <p>Based in Cagayan de Oro. Open to projects, and to the right full-time role.</p>
     </td>
-    <td width="30%" align="center">
-      <img src="https://raw.githubusercontent.com/ninoredoble/gnegr-portfolio/main/img/gnegr.png" width="180" alt="GNEGR Brand Emblem" /><br/>
+    <td width="38%" align="center" valign="top">
+      <img src="./nino-ascii.svg" width="240" alt="Niño Redoble, ASCII portrait" />
     </td>
   </tr>
 </table>
 
----
+## Selected work
 
-## 🌐 Portfolio & Brand
+<table>
+  <tr>
+    <td width="50%" valign="top"><b><a href="https://ninoredoble.is-a.dev/work/kivora/">Kivora</a></b><br/>Menu software for restaurants. Design, app, backend and QA.</td>
+    <td width="50%" valign="top"><b><a href="https://ninoredoble.is-a.dev/work/buynabay/">BuyNaBay</a></b><br/>A campus marketplace with an app, an admin dashboard and a kiosk.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b><a href="https://ninoredoble.is-a.dev/work/cepalco/">CEPALCO</a></b><br/>A complaint ticketing system an electric utility ran in production.</td>
+    <td width="50%" valign="top"><b><a href="https://ninoredoble.is-a.dev/lab/">The Lab</a></b><br/>Small interactive studies, each labelled for what's real and what's sample data.</td>
+  </tr>
+</table>
 
-👉 **[Live Portfolio — ninoredoble.is-a.dev](https://ninoredoble.is-a.dev/)** &nbsp;|&nbsp; 📖 **[Brand Guidelines](https://ninoredoble.is-a.dev/gnegr-brand-guidelines.html)**
+## Tools
 
----
-
-## 🛠️ Languages, Frameworks & Tools
-
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🚀 Frameworks & Libraries
-![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B2?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### ☁️ Cloud, Databases, DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_CLI-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe CC](https://img.shields.io/badge/Adobe_Creative_Cloud-DA1F26?style=for-the-badge&logo=adobecreativecloud&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" /> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></p>
 
 ---
 
-<br/>
 <div align="center">
-  <sub><i>Engineered with precision. Building, learning, improving 🚀</i></sub>
+  <sub><a href="https://ninoredoble.is-a.dev/">ninoredoble.is-a.dev</a></sub>
 </div>
