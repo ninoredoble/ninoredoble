@@ -20,7 +20,7 @@
   <tr>
     <td width="62%" valign="top">
       <p>I design and build web and mobile apps for businesses, from the first sketch to the version your customers use.</p>
-      <p>I'm a co-founder of MixCortex, where my co-founder and I built <a href="https://ninoredoble.is-a.dev/work/kivora/">Kivora</a>, a menu app for restaurants that's now live on the <a href="https://apps.apple.com/ph/app/kivora-digital-touchpoint/id6831002615">App Store</a>. Before that I helped build a ticketing system for <a href="https://ninoredoble.is-a.dev/work/cepalco/">CEPALCO</a>.</p>
+      <p>I'm a co-founder of MixCortex, where my co-founder and I built <a href="https://ninoredoble.is-a.dev/work/kivora/">Kivora</a>, a menu app for restaurants that's now live on the <a href="https://apps.apple.com/ph/app/kivora-digital-touchpoint/id6831002615">App Store</a>. Before that I helped build a ticketing system as an intern at <a href="https://ninoredoble.is-a.dev/work/cepalco/">CEPALCO</a>.</p>
       <p>Based in Cagayan de Oro. Open to projects, and to the right full-time role.</p>
     </td>
     <td width="38%" align="center" valign="top">
@@ -37,7 +37,7 @@
     <td width="50%" valign="top"><b><a href="https://ninoredoble.github.io/brownout/">Brownout</a></b><br/>A small game about how power really flows. Keep an island city lit till midnight.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><b><a href="https://ninoredoble.is-a.dev/work/cepalco/">CEPALCO</a></b><br/>A complaint ticketing system an electric utility ran in production.</td>
+    <td width="50%" valign="top"><b><a href="https://ninoredoble.is-a.dev/work/cepalco/">CEPALCO</a></b><br/>A complaint ticketing system and a fuel dashboard, built during my internship.</td>
     <td width="50%" valign="top"><b><a href="https://ninoredoble.github.io/tao-po/">Tao Po</a></b><br/>A webhook delivery service in Go and PostgreSQL. Orders still arrive when a server crashes.</td>
   </tr>
   <tr>
